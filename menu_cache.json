@@ -84,7 +84,45 @@
           "Spaghetti bolognese + salata (7,80 €)"
         ]
       }
+    },
+    "Restoran-Catering Zaboky": {
+      "facebook_url": "https://www.facebook.com/p/Restoran-Catering-Zaboky-100063838081316/",
+      "last_scrape": "2026-12-01T08:01:12.756526+01:00",
+      "menu_type": "weekly",
+      "menus": {
+        "2026-11-30": [
+          "Varivo od piletine (9,10 E)",
+          "Svinjski bečki, rižoto od tikvica, salata (9,10 E)",
+          "Puretina u umaku od pršuta i vina, tjestenina, salata (9,20 E)",
+          "Teleća kalja (9,90 E)"
+        ],
+        "2026-12-01": [
+          "Kiselo zelje s grahom, kobasica (9,10 E)",
+          "Pohane pileće rolice, povrće na lešo, salata (9,20 E)",
+          "Svinjska šnicla na lovački, restani krumpir, salata (9,40 E)",
+          "Teleća kalja (9,90 E)"
+        ],
+        "2026-12-02": [
+          "Varivo ričet, carsko meso (8,90 E)",
+          "Svinjsko pečenje, restani krumpir, salata (9,20 E)",
+          "Pohane palačinke, pomfrit, salata (9,20 E)",
+          "Teleća kalja (9,90 E)"
+        ],
+        "2026-12-03": [
+          "Varivo kelj, faširanac (9,10 E)",
+          "Kotlovina, slani krumpir, salata (9,50 E)",
+          "Svinjski zagrebački, mlinci, tartar, salata (9,80 E)",
+          "Teleća kalja (9,90 E)"
+        ],
+        "2026-12-04": [
+          "Pržene lignje, pomfrit, tartar (9,90 E)",
+          "Pohani oslić, povrće na lešo, tartar (9,50 E)",
+          "Tjestenina sa gamberima i lososom, salata (9,90 E)",
+          "Kotlet na samoborski, slani krumpir, salata (9,20 E)",
+          "Teleća kalja (9,90 E)"
+        ]
+      }
     }
   },
-  "sent_date": "2026-11-30"
+  "sent_date": "2026-12-01"
 }
