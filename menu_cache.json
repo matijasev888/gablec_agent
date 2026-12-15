@@ -83,7 +83,13 @@
           "Spaghetti bolognese + salata (7,80 €)"
         ]
       }
+    },
+    "Restoran-Catering Zaboky": {
+      "facebook_url": "https://www.facebook.com/p/Restoran-Catering-Zaboky-100063838081316/",
+      "last_scrape": "2026-12-15T08:01:05.091218+01:00",
+      "menu_type": "none",
+      "menus": {}
     }
   },
-  "sent_date": "2026-12-14"
+  "sent_date": "2026-12-15"
 }
