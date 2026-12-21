@@ -1,95 +1,41 @@
 {
-  "week_start": "2026-12-14",
+  "week_start": "2026-12-21",
   "restaurants": {
     "Restaurant \"Grašo\"": {
       "facebook_url": "https://www.facebook.com/p/Restaurant-Gra%C5%A1o-100055053834186/",
-      "last_scrape": "2026-12-14T08:01:11.463048+01:00",
+      "last_scrape": "2026-12-21T08:00:51.069899+01:00",
       "menu_type": "weekly",
       "menus": {
-        "2026-12-14": [
-          "RIŽOTO OD PILETINE, SALATA (7,90 €)",
+        "2026-12-21": [
+          "PILEĆI NARAVNI U UMAKU OD ŠAMPINJONA, TIJESTO, SALATA (8,50 €)",
+          "VOJNIČKI GRAH (8,00 €)",
           "KRVAVICE, RESTANI KRUMPIR, DINSTANO KISELO ZELJE (7,90 €)",
-          "SVINJSKI BEČKI, POMMES, TARTAR (7,50 €)",
-          "GRAH VARIVO + KOBASICA (7,40 €)",
-          "ZAGORSKA PLJESKAVICA, POMMES, LUK (7,10 €)"
+          "SVINJSKO PEČENJE, SELJAČKI KRUMPIR, SALATA (7,50 €)",
+          "PUNJENA PLJESKAVICA, POMMES, LUK (7,10 €)"
         ],
-        "2026-12-15": [
+        "2026-12-22": [
           "BUNCEK, RESTANI KRUMPIR, DINSTANO KISELO ZELJE (9,50 €)",
-          "MAĐARSKI GULAŠ (8,00 €)",
-          "KOTLET U UMAKU OD ŠAMPINJONA, TIJESTO, SALATA (7,90 €)",
-          "PILEĆI BATAK/ZABATAK (otkošteni) SA ŽARA, POMMES, LJUTI UMAK (7,30 €)",
-          "POHANE PALAČINKE ( šunka, sir ), POMMES, TARTAR (7,20 €)"
+          "POHANA PILETINA U CORNFLAKSU, POMMES, HAMBI UMAK (7,80 €)",
+          "HAMBURGER + POMMES (7,60 €)",
+          "ŠPAGETE BOLOGNESE, SALATA (7,40 €)",
+          "VINSKI GULAŠ (6,90 €)"
         ],
-        "2026-12-16": [
-          "POHANI PILEĆI JASTUČIĆI, POMMES, TARTAR (8,10 €)",
+        "2026-12-23": [
+          "MESNA ŠTRUCA, FRANCUSKI KRUMPIR, SALATA (8,20 €)",
           "FILEKI (7,90 €)",
           "KRVAVICE, RESTANI KRUMPIR, DINSTANO KISELO ZELJE (7,90 €)",
-          "SEKELI GULAŠ, RESTANI KRUMPIR (7,60 €)",
-          "CARSKO MESO SA ŽARA, POMMES, LUK (6,90 €)"
+          "PEČENA PILETINA, MLINCI, CIKLA (7,70 €)",
+          "MIX MESO ( ćevapi, pečenica, carsko meso ), POMMES, LUK (7,10 €)"
         ],
-        "2026-12-17": [
-          "JUNEĆI PAPRIKAŠ, TIJESTO, SALATA (11,00 €)",
-          "BUNCEK, RESTANI KRUMPIR, DINSTANO KISELO ZELJE (9,50 €)",
-          "TORTILJA ( pohana piletina, povrće, umak ) + POMMES (7,70 €)",
-          "PUNJENA PLJESKAVICA, POMMES, LUK (7,10 €)",
-          "RIČET VARIVO + KOBASICA (6,90 €)"
-        ],
-        "2026-12-18": [
+        "2026-12-24": [
           "PRŽENE LIGNJE, POMMES, TARTAR (9,90 €)",
           "RIŽOTO OD KOZICA (9,40 €)",
-          "PILEĆI MEDALJONI U UMAKU OD POVRĆA, TIJESTO, SALATA (8,00 €)",
+          "POHANI OSLIĆ, KRUMPIR S BLITVOM, TARTAR (8,80 €)",
           "PEČENICE, RESTANI KRUMPIR, DINSTANO KISELO ZELJE (8,00 €)",
-          "POHANI OSLIĆ, KRUMPIR SALATA (7,90 €)"
+          "PAPALINE, POMMES, LUK (6,50 €)"
         ]
       }
-    },
-    "Mondo pizzeria": {
-      "facebook_url": "https://www.facebook.com/mondozabok/",
-      "last_scrape": "2026-12-14T08:01:11.463048+01:00",
-      "menu_type": "weekly",
-      "menus": {
-        "2026-12-14": [
-          "Varivo kelj s faširancem (7,40 €)",
-          "Pileći bečki u cornflexu s kroketima + salata (7,80 €)",
-          "Spaghetti bolognese + salata (7,60 €)",
-          "Bečki s pomfritom + salata (7,70 €)",
-          "Pizza (7,80 €)"
-        ],
-        "2026-12-15": [
-          "Čobanac s tri vrste mesa i noklecima (7,50 €)",
-          "Medaljoni u umaku od šampinjona s tjesteninom + salata (7,70 €)",
-          "Spaghetti bolognese + salata (7,60 €)",
-          "Bečki s pomfritom + salata (7,70 €)",
-          "Pizza (7,80 €)"
-        ],
-        "2026-12-16": [
-          "Varivo grah s ričetom i kobasicom (7,40 €)",
-          "Pileće rolice s carskim povrćem na maslacu (8,20 €)",
-          "Spaghetti bolognese + salata (7,60 €)",
-          "Bečki s pomfritom + salata (7,70 €)",
-          "Pizza (7,80 €)"
-        ],
-        "2026-12-17": [
-          "Rižoto s povrćem i svinjetinom + salata (7,40 €)",
-          "Punjena pljeskavica sa zapečenim grahom + salata (7,60 €)",
-          "Spaghetti bolognese + salata (7,60 €)",
-          "Bečki s pomfritom + salata (7,70 €)",
-          "Pizza (7,80 €)"
-        ],
-        "2026-12-18": [
-          "Pohani file oslića s krumpir salatom (8,20 €)",
-          "Špikovana svinjetina s pekarskim krumpirom + salata (7,60 €)",
-          "Pržene lignje s pomfritom + tartar (9,90 €)",
-          "Spaghetti bolognese + salata (7,80 €)"
-        ]
-      }
-    },
-    "Restoran-Catering Zaboky": {
-      "facebook_url": "https://www.facebook.com/p/Restoran-Catering-Zaboky-100063838081316/",
-      "last_scrape": "2026-12-18T08:00:48.375676+01:00",
-      "menu_type": "none",
-      "menus": {}
     }
   },
-  "sent_date": "2026-12-18"
+  "sent_date": "2026-12-21"
 }
